@@ -20,7 +20,7 @@ html {
 article {
   padding: 10px;
   margin: 0; /* Changed from 10px to 0 */
-  background: #b8b8ff;
+  background: #fff8f8;
   flex: 1;
 }
 
@@ -61,14 +61,14 @@ nav input[type="search"] {
   max-width: 250px;
   padding: 8px 12px;
   font-size: 1rem;
-  border: 1px solid #1800a3;
+  border: 1px solid #43243a;
   border-radius: 4px;
 }
 
 nav input[type="submit"] {
   padding: 8px 16px;
   font-size: 1rem;
-  background-color: #1800a3;
+  background-color: #43243a;
   color: white;
   border: none;
   border-radius: 4px;
@@ -76,12 +76,12 @@ nav input[type="submit"] {
 }
 
 nav input[type="submit"]:hover {
-  background-color: #FFD8BE;
-  color: #1800a3;
+  background-color: #c5a78b;
+  color: #43243a;
 }
 
 nav ul li a:hover {
-  color: #FFD8BE;
+  color: #c5a78b;
   transition: color 0.3s ease;
 } /* <-- Added missing closing brace */
 
