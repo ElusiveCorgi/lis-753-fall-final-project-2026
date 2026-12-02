@@ -134,7 +134,7 @@ footer {
 
 /* Individual Book Card Styling */
 .book-card {
-  background: #ffffff;
+  background: #e9dccb;
   border: 1px solid #e0e0e0;
   border-radius: 8px;
   padding: 16px;
@@ -156,7 +156,7 @@ footer {
 }
 
 .book-title {
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: bold;
   font-style: italic;
 }
