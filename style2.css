@@ -1,3 +1,13 @@
+/* ========================================
+   THE INHERITED STORY - BOOKS PAGE
+   ======================================== */
+
+/* 1. GENERAL PAGE STYLING */
+
+* {
+  box-sizing: border-box;
+}
+
 html {
   font-family: 'Lexend', sans-serif;
   font-optical-sizing: auto;
@@ -5,137 +15,183 @@ html {
   font-style: normal;
 }
 
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff8f0;
+  color: #43243a;
+}
+
+/* Keeps the page content from touching the edges */
+.site-header,
+.books,
+.book-grid {
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+
+/* 2. HEADER */
+
+.site-header {
+  background-color: #e9dccb;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
 .header {
-  height: auto;
-  padding: 10px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-width: 0;
 }
 
 .header article {
   margin: 0;
+  padding: 0;
+  background: transparent;
 }
 
-.header article:nth-of-type(1) {
-  flex: 2;
-}
-
-article {
-  padding: 10px;
+/* Website title */
+.header h1 {
   margin: 0;
-  background: #fff8f8;
-  flex: 1;
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  color: #43243a;
+  white-space: nowrap;
 }
 
-p.header-text {
-  font-weight: bold;
-  font-size: 18px;
-  font-style: italic;
-  margin: 0;
-}
 
-section {
-  zoom: 0.8;
-  display: flex;
-  box-sizing: border-box;
-}
+/* 3. NAVIGATION AND SEARCH */
 
 nav {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding-top: 20px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  min-width: 0;
 }
 
 nav ul {
   display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
   list-style: none;
-  padding-left: 0;
+  padding: 0;
   margin: 0;
+  white-space: nowrap;
+}
+
+nav ul li {
+  flex: 0 0 auto;
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 7px 10px;
+  background-color: #ffffff;
+  color: #43243a;
+  text-decoration: none;
+  border: 1px solid #43243a;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus-visible {
+  background-color: #43243a;
+  color: #fff8f0;
+}
+
+/* Search form */
+nav form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  flex: 0 0 auto;
 }
 
 nav input[type="search"] {
-  width: 100%;
-  max-width: 500px;
-  padding: 8px 12px;
-  font-size: 1rem;
+  width: 120px;
+  min-width: 0;
+  padding: 8px;
+  font-family: inherit;
+  font-size: 0.85rem;
   border: 1px solid #43243a;
   border-radius: 4px;
 }
 
 nav input[type="submit"] {
-  padding: 8px 16px;
-  font-size: 1rem;
+  padding: 8px 12px;
+  font-family: inherit;
+  font-size: 0.85rem;
   background-color: #43243a;
-  color: white;
+  color: #ffffff;
   border: none;
   border-radius: 4px;
   cursor: pointer;
 }
 
-nav input[type="submit"]:hover {
+nav input[type="submit"]:hover,
+nav input[type="submit"]:focus-visible {
   background-color: #c5a78b;
   color: #43243a;
 }
 
-nav ul li a {
-  display: inline-block;
-  padding: 8px 16px;
-  background-color: #ffffff;
+/* Visible keyboard focus */
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #9b665b;
+  outline-offset: 3px;
+}
+
+
+/* 4. BOOK PAGE INTRODUCTION */
+
+.books {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.books h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 2rem;
   color: #43243a;
-  text-decoration: none;
-  border: 2px solid #43243a;
-  border-radius: 6px;
-  transition: all 0.3s ease;
 }
 
-nav ul li a:hover {
-  background-color: #43243a;
-  color: #FFD8BE;
+.books p {
+  margin-top: 0;
+  margin-bottom: 0;
+  line-height: 1.6;
 }
 
-footer {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-}
 
-/* Mobile */
-@media all and (min-width: 375px) {
-}
+/* 5. BOOK GRID */
 
-/* Tablet */
-@media all and (min-width: 768px) {
-  .header {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  caption {
-    font-size: 2rem;
-  }
-
-  td, th {
-    padding: 16px 24px;
-  }
-
-  .books {
-  margin-left: 16px;
-}
-
-/* THE 4-COLUMN GRID */
 .book-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
+  padding-bottom: 40px;
 }
 
-/* Individual Book Card Styling */
+/* Individual book card */
 .book-card {
-  background: #e9dccb;
-  border: 1px solid #e0e0e0;
+  height: 100%;
+  background-color: #e9dccb;
+  border: 1px solid #c5a78b;
   border-radius: 8px;
   padding: 16px;
   text-align: center;
@@ -147,32 +203,167 @@ footer {
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
 }
 
+/* Book cover images */
 .book-card img {
+  display: block;
   width: 100%;
   aspect-ratio: 2 / 3;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 4px;
   margin-bottom: 12px;
 }
 
+/* Book titles */
 .book-title {
-  font-size: 1.5rem;
+  margin: 8px 0;
+  font-size: 1.25rem;
   font-weight: bold;
   font-style: italic;
+  color: #43243a;
 }
 
+/* Author names */
 .book-author {
+  margin: 6px 0;
   font-size: 0.9rem;
-  color: #666;
+  color: #5f514e;
 }
 
+/* Book genres */
 .book-genre {
+  margin: 6px 0;
+  font-size: 0.9rem;
   font-weight: bold;
   color: #43243a;
 }
 
+/* Entire card is clickable */
 .book-link {
-  text-decoration: none;
-  color: inherit;
   display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.book-link:focus-visible .book-card {
+  outline: 3px solid #9b665b;
+  outline-offset: 3px;
+}
+
+
+/* 6. RESPONSIVE LAYOUT */
+
+/* Tablet */
+@media screen and (max-width: 1000px) {
+  .site-header,
+  .books,
+  .book-grid {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .header {
+    gap: 10px;
+  }
+
+  nav {
+    gap: 6px;
+  }
+
+  nav ul {
+    gap: 4px;
+  }
+
+  nav ul li a {
+    padding: 6px 7px;
+    font-size: 0.8rem;
+  }
+
+  nav input[type="search"] {
+    width: 90px;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* Smaller screens */
+@media screen and (max-width: 650px) {
+  .site-header,
+  .books,
+  .book-grid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .header {
+    gap: 8px;
+  }
+
+  .header h1 {
+    font-size: 1.1rem;
+  }
+
+  nav {
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  nav ul {
+    gap: 4px;
+  }
+
+  nav ul li a {
+    padding: 5px 6px;
+    font-size: 0.7rem;
+  }
+
+  nav input[type="search"] {
+    width: 65px;
+    padding: 6px;
+    font-size: 0.7rem;
+  }
+
+  nav input[type="submit"] {
+    padding: 6px 8px;
+    font-size: 0.7rem;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .books h2 {
+    font-size: 1.7rem;
+  }
+
+  .book-card {
+    padding: 10px;
+  }
+
+  .book-title {
+    font-size: 1rem;
+  }
+}
+
+/* Very narrow screens */
+@media screen and (max-width: 380px) {
+  .header h1 {
+    font-size: 0.95rem;
+  }
+
+  nav ul li a {
+    padding: 4px;
+    font-size: 0.65rem;
+  }
+
+  nav input[type="search"] {
+    width: 52px;
+  }
+
+  nav input[type="submit"] {
+    padding: 5px 6px;
+  }
 }
