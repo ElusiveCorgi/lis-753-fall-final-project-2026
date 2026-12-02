@@ -188,13 +188,12 @@ input:focus-visible {
 }
 
 footer {
-  Background-color: #e9dccb;
-  Color: #43243a;
+  background-color: #e9dccb;
+  color: #43243a;
   font-weight: bold;
   text-align: center;
   padding: 10px;
   margin: 10px;
-  box-sizing: border-box;
   display: flex;
   justify-content: center;
 }
