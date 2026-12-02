@@ -257,3 +257,70 @@ footer {
     padding: 5px 6px;
   }
 }
+
+/* ========================================
+   THEMES PAGE
+   ======================================== */
+
+.themes-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 24px 48px;
+}
+
+.themes-page h1 {
+  margin-bottom: 12px;
+}
+
+.themes-page .page-intro {
+  max-width: 750px;
+  margin-top: 0;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+/* 2 themes per row (2 rows total for 4 themes) */
+.themes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Boxed card with everything centered */
+.theme-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* Centers the tiny image horizontally */
+  text-align: center;      /* Centers the heading and paragraph text */
+  background-color: #ffffff;
+  border: 1px solid #9b665b;
+  border-radius: 8px;
+  padding: 28px 24px;
+  gap: 12px;
+}
+
+/* Tiny theme icon */
+.theme-image {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.theme-name {
+  margin: 4px 0 0;
+  font-size: 1.3rem;
+  color: #43243a;
+}
+
+.theme-description {
+  margin: 0;
+  line-height: 1.6;
+  max-width: 55ch;         /* Keeps centered text easy to read */
+}
+
+/* Stack into 1 column on mobile screens */
+@media screen and (max-width: 750px) {
+  .themes-grid {
+    grid-template-columns: 1fr;
+  }
+}
