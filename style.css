@@ -145,11 +145,11 @@ footer {
   }
 
   .about-text {
-    flex: 3; /* Takes up 3 parts out of 4 (75%) */
+    flex: 1; /* Takes up 3 parts out of 4 (75%) */
   }
 
   .about-image {
-    flex: 1; /* Takes up 1 part out of 4 (25%) */
+    flex: 3; /* Takes up 1 part out of 4 (25%) */
   }
 }
 
