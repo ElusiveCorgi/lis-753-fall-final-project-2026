@@ -120,10 +120,11 @@ footer {
   td, th {
     padding: 16px 24px;
   }
-}
 
-  h2, p {
-  margin-right: 16px;
+  .container {
+  max-width: 1100px; /* Match the width of your header / book-grid */
+  margin: 0 auto;    /* Centers the block on the page */
+  padding: 0 20px;   /* Keeps text off the screen edge on smaller screens */
 }
 
 /* THE 4-COLUMN GRID */
