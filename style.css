@@ -5,8 +5,8 @@ html {
   font-style: normal;
 }
 
-#header {
-  height: auto; 
+.header {
+  height: auto;
   padding: 10px;
   display: flex;
   flex-direction: column;
@@ -28,7 +28,7 @@ article {
 
 section {
   zoom: 0.8;
-  display: block; 
+  display: flex;
   box-sizing: border-box;
 }
 
@@ -42,7 +42,7 @@ nav {
 
 nav ul {
   display: flex;
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
   gap: 15px;
   list-style: none;
   padding-left: 0;
@@ -50,7 +50,7 @@ nav ul {
 }
 
 nav input[type="search"] {
-  width: 100%; 
+  width: 100%;
   max-width: 250px;
   padding: 8px 12px;
   font-size: 1rem;
@@ -60,7 +60,7 @@ nav input[type="search"] {
 
 nav input[type="submit"] {
   padding: 8px 16px;
-  font-size: 1rem;     
+  font-size: 1rem;
   background-color: #1800a3;
   color: white;
   border: none;
@@ -74,38 +74,35 @@ nav input[type="submit"]:hover {
 }
 
 nav ul li a:hover {
-  color: #FFD8BE; 
+  color: #FFD8BE;
   transition: color 0.3s ease;
+} /* <-- Added missing closing brace */
 
-section {
-    display: flex; 
-  }
+article {
+  flex: 1;
+}
 
-  article {
-    flex: 1;
-  }
+article:nth-of-type(1) {
+  flex: 2;
+}
 
-  article:nth-of-type(1) {
-    flex: 2;
-  }
-
-  footer {
-    display: grid; 
-    grid-template-columns: repeat(3, 1fr); 
-  }
+footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
 
 /* Mobile */
 @media all and (min-width: 375px) {
-
 }
 
 /* Tablet */
 @media all and (min-width: 768px) {
-  #header {
-    flex-direction: row; 
+  .header {
+    flex-direction: row;
     justify-content: space-between;
+    align-items: center;
   }
-  
+
   caption {
     font-size: 2rem;
   }
@@ -113,30 +110,14 @@ section {
   td, th {
     padding: 16px 24px;
   }
+} /* <-- Added missing closing brace */
 
 /* Desktop */
 @media all and (min-width: 1200px) {
-  #header {
+  .header {
     height: 100px;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-  }
-
-  section {
-    display: flex; 
-  }
-
-  article {
-    flex: 1;
-  }
-
-  article:nth-of-type(1) {
-    flex: 2;
-  }
-
-  footer {
-    display: grid; 
-    grid-template-columns: repeat(3, 1fr); 
   }
 }
