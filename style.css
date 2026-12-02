@@ -129,23 +129,34 @@ footer {
     padding: 16px 24px;
   }
 } /* <-- Added missing closing brace */
+/* Make the article a horizontal flex container */
+.about {
+  display: flex;
+  flex-direction: column; /* Stacks neatly on small mobile screens */
+  gap: 20px;
+  align-items: center;
+}
 
-/* Desktop */
-@media all and (min-width: 1200px) {
-  .header {
-    height: 100px;
+/* Switch to the 75% / 25% side-by-side split on Tablet and Desktop */
+@media all and (min-width: 768px) {
+  .about {
     flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
+  }
+
+  .about-text {
+    flex: 3; /* Takes up 3 parts out of 4 (75%) */
+  }
+
+  .about-image {
+    flex: 1; /* Takes up 1 part out of 4 (25%) */
   }
 }
 
-.about {
-  margin-top: 30px;          /* Creates space between the header and this section */
-  padding: 20px;             /* Creates a colored frame around the articles inside */
-  background-color: #9b665b; /* Warm peach tone that contrasts with your #b8b8ff header */
-  border-radius: 8px;        /* Softens the outer corners of the box */
-  display: flex;
-  flex-direction: column;    /* Stacks articles vertically on mobile */
-  gap: 20px;                 /* Space between the articles inside */
+/* Keep the image inside its 25% box */
+.about-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
 }
+
