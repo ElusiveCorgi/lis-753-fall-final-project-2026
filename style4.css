@@ -301,10 +301,10 @@ footer {
 
 /* Tiny theme icon */
 img {
-  width: 50px;
-  height: 50px;
-  max-width: 50px;
-  max-height: 50px;
+  width: 80px;
+  height: 80px;
+  max-width: 80px;
+  max-height: 80px;
   object-fit: contain;
 }
 
