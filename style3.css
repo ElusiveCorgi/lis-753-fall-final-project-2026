@@ -297,7 +297,7 @@ footer {
   flex-direction: column;
 }
 
-.learn-more-btn {
+.learn-more-button {
   display: inline-block;
   align-self: flex-start; /* Prevents button from stretching full width */
   margin-top: auto;       /* Pushes button to the bottom of the card */
@@ -310,6 +310,6 @@ footer {
   transition: background-color 0.2s ease;
 }
 
-.learn-more-btn:hover {
+.learn-more-button:hover {
   background-color: #1a252f;
 }
