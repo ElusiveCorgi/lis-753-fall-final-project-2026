@@ -319,3 +319,7 @@ body > p {
 .learn-more-button:hover {
   background-color: #c5a78b;
 }
+
+.checked {
+  color: orange;
+}
