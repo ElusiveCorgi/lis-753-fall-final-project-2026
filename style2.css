@@ -156,8 +156,7 @@ footer {
 }
 
 .book-title {
-  font-size: 1.1rem;
-  margin-bottom: 4px;
+  font-size: 2rem;
   font-weight: bold;
   font-style: italic;
 }
@@ -165,12 +164,11 @@ footer {
 .book-author {
   font-size: 0.9rem;
   color: #666;
-  margin-bottom: 8px;
 }
 
 .book-genre {
   font-weight: bold;
-  color: #1a73e8;
+  color: #43243a;
 }
 
 .book-link {
