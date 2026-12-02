@@ -145,11 +145,11 @@ footer {
   }
 
   .about-text {
-    flex: 1; /* Takes up 3 parts out of 4 (75%) */
+    flex: 2; /* Takes up 3 parts out of 4 (75%) */
   }
 
   .about-image {
-    flex: 3; /* Takes up 1 part out of 4 (25%) */
+    flex: 2; /* Takes up 1 part out of 4 (25%) */
   }
 }
 
@@ -159,5 +159,9 @@ footer {
   height: auto;
   display: block;
   border-radius: 6px;
+}
+
+.about h3 {
+  font-size: 2.5rem;
 }
 
