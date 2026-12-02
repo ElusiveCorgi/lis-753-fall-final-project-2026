@@ -136,6 +136,7 @@ footer {
   gap: 20px;
   align-items: center;
   color: #fff8f8;
+  background-color: #9b665b;
 }
 
 /* Switch to the 75% / 25% side-by-side split on Tablet and Desktop */
