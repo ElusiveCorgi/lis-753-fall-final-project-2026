@@ -140,7 +140,7 @@ footer {
   }
 }
 
-.journal {
+.about {
   margin-top: 30px;          /* Creates space between the header and this section */
   padding: 20px;             /* Creates a colored frame around the articles inside */
   background-color: #9b665b; /* Warm peach tone that contrasts with your #b8b8ff header */
