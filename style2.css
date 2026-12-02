@@ -166,3 +166,9 @@ h2, p {
   font-weight: bold;
   color: #1a73e8;
 }
+
+.book-link {
+  text-decoration: none;
+  color: inherit;
+  display: block; /* Ensures the link wraps the entire card properly */
+}
