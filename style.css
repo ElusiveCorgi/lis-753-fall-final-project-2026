@@ -10,8 +10,20 @@ html {
   padding: 10px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  /* Removed gap: 10px; */
 }
+
+.header article {
+  margin: 0;
+}
+
+article {
+  padding: 10px;
+  margin: 0; /* Changed from 10px to 0 */
+  background: #b8b8ff;
+  flex: 1;
+}
+
 
 p.header-text {
   font-weight: bold;
@@ -20,11 +32,6 @@ p.header-text {
   margin: 0;
 }
 
-article {
-  padding: 10px;
-  margin: 10px;
-  background: #b8b8ff;
-}
 
 section {
   zoom: 0.8;
