@@ -160,9 +160,11 @@ body > p {
 .book-review {
   display: flex;
   max-width: 1352px;
-  margin: 0 auto 24px;
-  border: 1px solid #9b665b;
-  background-color: #ffffff;
+  margin-left: 24px;
+  margin-right: 24px;
+  margin-bottom: 24px;
+  border: 2px solid #9b665b;
+  background-color: #fff8f0;
   overflow: hidden;
 }
 
