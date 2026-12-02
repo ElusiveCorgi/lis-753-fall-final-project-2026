@@ -201,7 +201,7 @@ input:focus-visible {
 .book-card {
   height: 100%;
   background-color: #e9dccb;
-  border: 1px solid #c5a78b;
+  border: 2px solid #c5a78b;
   border-radius: 8px;
   padding: 16px;
   text-align: center;
