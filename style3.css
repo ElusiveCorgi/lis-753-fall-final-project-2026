@@ -270,9 +270,10 @@ body > p {
 
 .author-profile {
   display: flex;
-  width: 80%;
+  width: 90%;
   border: 1px solid #9b665b;
   overflow: hidden;
+  margin-bottom: 24px;
 }
 
 .author-profile img {
