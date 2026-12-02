@@ -122,9 +122,7 @@ footer {
   }
 
   .books {
-  max-width: 1100px; /* Match the width of your header / book-grid */
-  margin: 0 auto;    /* Centers the block on the page */
-  padding: 0 20px;   /* Keeps text off the screen edge on smaller screens */
+  margin-left: 16px;
 }
 
 /* THE 4-COLUMN GRID */
