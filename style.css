@@ -140,19 +140,12 @@ footer {
   }
 }
 
-#journal {
+.journal {
   margin-top: 30px;          /* Creates space between the header and this section */
   padding: 20px;             /* Creates a colored frame around the articles inside */
-  background-color: #FFD8BE; /* Warm peach tone that contrasts with your #b8b8ff header */
+  background-color: #9b665b; /* Warm peach tone that contrasts with your #b8b8ff header */
   border-radius: 8px;        /* Softens the outer corners of the box */
   display: flex;
   flex-direction: column;    /* Stacks articles vertically on mobile */
   gap: 20px;                 /* Space between the articles inside */
-}
-
-/* Optional: Give the articles inside #journal a crisp white card look */
-#journal article {
-  background-color: #ffffff;
-  margin: 0;                 /* Lets the section's gap: 20px handle spacing cleanly */
-  border-radius: 6px;
 }
