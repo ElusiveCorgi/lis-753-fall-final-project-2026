@@ -80,10 +80,21 @@ nav input[type="submit"]:hover {
   color: #43243a;
 }
 
+nav ul li a {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  color: #43243a;
+  text-decoration: none;
+  border: 2px solid #43243a;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
 nav ul li a:hover {
-  color: #c5a78b;
-  transition: color 0.3s ease;
-} /* <-- Added missing closing brace */
+  background-color: #43243a;
+  color: #FFD8BE;
+}
 
 article {
   flex: 1;
@@ -127,4 +138,21 @@ footer {
     justify-content: space-between;
     align-items: center;
   }
+}
+
+#journal {
+  margin-top: 30px;          /* Creates space between the header and this section */
+  padding: 20px;             /* Creates a colored frame around the articles inside */
+  background-color: #FFD8BE; /* Warm peach tone that contrasts with your #b8b8ff header */
+  border-radius: 8px;        /* Softens the outer corners of the box */
+  display: flex;
+  flex-direction: column;    /* Stacks articles vertically on mobile */
+  gap: 20px;                 /* Space between the articles inside */
+}
+
+/* Optional: Give the articles inside #journal a crisp white card look */
+#journal article {
+  background-color: #ffffff;
+  margin: 0;                 /* Lets the section's gap: 20px handle spacing cleanly */
+  border-radius: 6px;
 }
