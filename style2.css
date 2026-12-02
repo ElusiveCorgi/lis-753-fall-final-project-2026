@@ -10,20 +10,22 @@ html {
   padding: 10px;
   display: flex;
   flex-direction: column;
-  /* Removed gap: 10px; */
 }
 
 .header article {
   margin: 0;
 }
 
+.header article:nth-of-type(1) {
+  flex: 2;
+}
+
 article {
   padding: 10px;
-  margin: 0; /* Changed from 10px to 0 */
+  margin: 0;
   background: #fff8f8;
   flex: 1;
 }
-
 
 p.header-text {
   font-weight: bold;
@@ -31,7 +33,6 @@ p.header-text {
   font-style: italic;
   margin: 0;
 }
-
 
 section {
   zoom: 0.8;
@@ -95,6 +96,11 @@ nav ul li a:hover {
   color: #FFD8BE;
 }
 
+footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
 /* Mobile */
 @media all and (min-width: 375px) {
 }
@@ -114,16 +120,17 @@ nav ul li a:hover {
   td, th {
     padding: 16px 24px;
   }
+}
 
 h2, p {
-    padding: 16px;
+  padding: 16px;
 }
 
 /* THE 4-COLUMN GRID */
 .book-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
-  gap: 24px; /* Space between rows and columns */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
 }
 
 /* Individual Book Card Styling */
@@ -143,7 +150,7 @@ h2, p {
 
 .book-card img {
   width: 100%;
-  aspect-ratio: 2 / 3; /* Keeps all book covers uniform */
+  aspect-ratio: 2 / 3;
   object-fit: cover;
   border-radius: 4px;
   margin-bottom: 12px;
@@ -170,5 +177,5 @@ h2, p {
 .book-link {
   text-decoration: none;
   color: inherit;
-  display: block; /* Ensures the link wraps the entire card properly */
+  display: block;
 }
