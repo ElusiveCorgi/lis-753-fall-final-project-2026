@@ -264,6 +264,7 @@ footer {
   width: 100%;
   border: 1px solid #ddd;
   overflow: hidden;
+  gap: 24px;
 }
 
 .author-profile img {
