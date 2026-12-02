@@ -192,8 +192,8 @@ footer {
   color: #43243a;
   font-weight: bold;
   text-align: center;
-  padding: 10px;
-  margin: 10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
   display: flex;
   justify-content: center;
 }
