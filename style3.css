@@ -258,3 +258,35 @@ footer {
     padding: 5px 6px;
   }
 }
+
+.author-profile {
+  display: flex;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.author-profile img {
+  flex: 0 0 25%;
+  width: 25%;
+  height: auto;
+  object-fit: cover;
+}
+
+.author-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Stack vertically on small screens */
+@media (max-width: 600px) {
+  .author-profile {
+    flex-direction: column;
+  }
+
+  .author-profile img {
+    width: 100%;
+    flex: none;
+  }
+}
