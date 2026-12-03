@@ -114,8 +114,8 @@
   font-family: inherit;
   font-size: 0.95rem;
   color: #43243a;
-  background-color: #fff8f0;
-  border: 1px solid #43243a;
+  background-color: #e9dccb;
+  border: 2px solid #c5a78a;
   border-radius: 6px;
 }
 
@@ -184,6 +184,6 @@
 
 #register:hover,
 #register:focus-visible {
-  background-color: #c5a78b;
+  background-color: #c5a78a;
   color: #43243a;
 }
