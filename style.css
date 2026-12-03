@@ -1,289 +1,189 @@
 /* ========================================
-   THE INHERITED STORY - HOME PAGE
+   7. MAIN CONTENT & CARDS
    ======================================== */
 
-/* 1. GENERAL PAGE STYLING */
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  font-family: 'Lexend', sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-}
-
-body {
-  margin: 0;
-  padding: 0;
-  background-color: #fff8f0;
-  color: #43243a;
-}
-
-.site-header {
-  width: 100%;
-  background-color: #e9dccb;
-  padding: 12px 0;
-}
-
-.header {
+.page-container {
   max-width: 1400px;
-  margin: 0 auto;
+  margin: 30px auto;
   padding: 0 24px;
-}
-
-/* 2. HEADER */
-
-.site-header {
-  background-color: #e9dccb;
-  padding-top: 20px;
-  padding-bottom: 20px;
-}
-
-.header {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  min-width: 0;
+  flex-direction: column;
+  gap: 28px;
 }
 
-.header article {
-  margin: 0;
-  padding: 0;
-  background: transparent;
-}
-
-/* Website title */
-.header h1 {
-  margin: 0;
-  font-size: clamp(1.25rem, 2.5vw, 2rem);
-  color: #43243a;
-  white-space: nowrap;
-}
-
-
-/* 3. NAVIGATION AND SEARCH */
-
-nav {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 12px;
-  min-width: 0;
-}
-
-nav ul {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  align-items: center;
-  gap: 8px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  white-space: nowrap;
-}
-
-nav ul li {
-  flex: 0 0 auto;
-}
-
-nav ul li a {
-  display: inline-block;
-  padding: 7px 10px;
+/* Shared style for all three boxes */
+.card-box {
   background-color: #ffffff;
+  border: 1px solid #d8c7b4;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 4px 12px rgba(67, 36, 58, 0.06);
+}
+
+.card-box h2 {
+  margin-top: 0;
   color: #43243a;
-  text-decoration: none;
-  border: 1px solid #43243a;
-  border-radius: 6px;
-  font-size: 0.9rem;
-  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-nav ul li a:hover,
-nav ul li a:focus-visible {
-  background-color: #43243a;
-  color: #fff8f0;
+.card-box p {
+  line-height: 1.65;
 }
 
-/* Search form */
-nav form {
+/* TOP BOX: Stories We Carry (50% Text / 50% Image) */
+.about {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  gap: 24px;
   align-items: center;
-  gap: 5px;
-  margin: 0;
-  flex: 0 0 auto;
 }
 
-nav input[type="search"] {
-  width: 120px;
-  min-width: 0;
-  padding: 8px;
-  font-family: inherit;
-  font-size: 0.85rem;
-  border: 1px solid #43243a;
-  border-radius: 4px;
+.about-text,
+.about-image {
+  flex: 1;
+  width: 100%;
 }
 
-nav input[type="submit"] {
-  padding: 8px 12px;
-  font-family: inherit;
-  font-size: 0.85rem;
-  background-color: #43243a;
-  color: #ffffff;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
+.about h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #9b665b;
+  margin-bottom: 8px;
 }
 
-nav input[type="submit"]:hover,
-nav input[type="submit"]:focus-visible {
-  background-color: #c5a78b;
-  color: #43243a;
+.about h3 {
+  font-size: clamp(1.75rem, 3vw, 2.6rem);
+  line-height: 1.2;
+  margin: 0 0 16px 0;
 }
 
-/* Visible keyboard focus */
-a:focus-visible,
-input:focus-visible {
-  outline: 3px solid #9b665b;
-  outline-offset: 3px;
-}
-
-
-/* 6. RESPONSIVE LAYOUT */
-
-/* Tablet */
-@media screen and (max-width: 1000px) {
-  .site-header {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-
-  .header {
-    gap: 10px;
-  }
-
-  nav {
-    gap: 6px;
-  }
-
-  nav ul {
-    gap: 4px;
-  }
-
-  nav ul li a {
-    padding: 6px 7px;
-    font-size: 0.8rem;
-  }
-
-  nav input[type="search"] {
-    width: 90px;
-  }
-}
-
-footer {
-  background-color: #e9dccb;
-  color: #43243a;
-  font-weight: bold;
-  text-align: center;
-  padding-top: 20px;
-  padding-bottom: 20px;
-  display: flex;
-  justify-content: center;
-}
-
-/* Smaller screens */
-@media screen and (max-width: 650px) {
-  .site-header {
-    padding-left: 12px;
-    padding-right: 12px;
-  }
-
-  .header {
-    gap: 8px;
-  }
-
-  .header h1 {
-    font-size: 1.1rem;
-  }
-
-  nav {
-    overflow-x: auto;
-    scrollbar-width: thin;
-  }
-
-  nav ul {
-    gap: 4px;
-  }
-
-  nav ul li a {
-    padding: 5px 6px;
-    font-size: 0.7rem;
-  }
-
-  nav input[type="search"] {
-    width: 65px;
-    padding: 6px;
-    font-size: 0.7rem;
-  }
-
-  nav input[type="submit"] {
-    padding: 6px 8px;
-    font-size: 0.7rem;
-  }
-}
-
-/* Very narrow screens */
-@media screen and (max-width: 380px) {
-  .header h1 {
-    font-size: 0.95rem;
-  }
-
-  nav ul li a {
-    padding: 4px;
-    font-size: 0.65rem;
-  }
-
-  nav input[type="search"] {
-    width: 52px;
-  }
-
-  nav input[type="submit"] {
-    padding: 5px 6px;
-  }
-}
-
-/* Switch to the 75% / 25% side-by-side split on Tablet and Desktop */
-@media all and (min-width: 768px) {
-  .about {
-    flex-direction: row;
-  }
-
-  .about-text {
-    flex: 2; /* Takes up 3 parts out of 4 (75%) */
-  }
-
-  .about-image {
-    flex: 2; /* Takes up 1 part out of 4 (25%) */
-  }
-}
-
-/* Keep the image inside its 25% box */
 .about-image img {
   width: 100%;
   height: auto;
   display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* BOTTOM ROW: Side-by-Side Boxes */
+.two-column-row {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.explaining-box,
+.submit-review-section {
+  flex: 1;
+}
+
+/* Switch to side-by-side layouts on Tablet & Desktop */
+@media screen and (min-width: 850px) {
+  .about {
+    flex-direction: row;
+  }
+
+  .two-column-row {
+    flex-direction: row;
+    align-items: stretch;
+  }
+}
+
+/* ========================================
+   8. REVIEW FORM & STAR RATING
+   ======================================== */
+
+#review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #43243a;
+  background-color: #fff8f0;
+  border: 1px solid #43243a;
   border-radius: 6px;
-  padding: 10px;
 }
 
-.about h3 {
-  font-size: 3.5rem;
+.form-group textarea {
+  resize: vertical;
 }
 
+.required {
+  color: #b03a2e;
+}
+
+/* Interactive 5-Star Rating */
+.star-input {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.star-input input[type="radio"] {
+  display: none;
+}
+
+.star-input label {
+  font-size: 1.6rem;
+  color: #d8c7b4;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.star-input input[type="radio"]:checked ~ label,
+.star-input label:hover,
+.star-input label:hover ~ label {
+  color: #d49b35;
+}
+
+/* Radio Button Rows */
+.radio-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio-row input[type="radio"] {
+  accent-color: #43243a;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Submit Button */
+#register {
+  align-self: flex-start;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: #43243a;
+  color: #fff8f0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#register:hover,
+#register:focus-visible {
+  background-color: #c5a78b;
+  color: #43243a;
+}
