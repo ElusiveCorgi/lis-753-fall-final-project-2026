@@ -310,7 +310,7 @@ footer {
   font-size: 1rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: #9b665b;
+  color: #573a32;
   margin-bottom: 8px;
 }
 
@@ -331,7 +331,7 @@ footer {
   display: block;
   border-radius: 8px;
   object-fit: cover;
-  border: 2px dotted #c5a78a;
+  border: 10px dotted #c5a78a;
   border-style:
 }
 
