@@ -103,7 +103,11 @@
   flex-direction: column;
   gap: 16px;
   margin-top: 16px;
-  color: #fff8f0
+  color: #43233a
+}
+
+#review-form p {
+  color:#43233a
 }
 
 .form-group {
