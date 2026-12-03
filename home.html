@@ -14,6 +14,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
        
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     </head>
    <body>
     <header class="site-header">
@@ -59,75 +60,78 @@
     Whether rooted in historical drama, mystery, or magical realism, multigenerational fiction asks a timeless question: <em>What do we inherit from
     those who came before us—and what will we leave behind?</em></p>
     <section class="submit-review-section">
-     <article> 
-          <h2>Submit a Review</h2> 
-            <p>Our team is always looking to add thoughtful reviews of multigenerational novels and family sagas to our site. Have a book we should feature next? Submit your rating and review below!</p> 
-          <form id="review-form">
-            <div class="form-row"> 
-              <label for="name"><strong>Your Name</strong></label> 
-              <input type="text" name="name" placeholder="Your Name" id="reviewer-name"> 
-            </div> 
-            <div> 
-              <label for="email"><strong>Your Email</strong></label> 
-              <input type="email" name="email" placeholder="Your email" id="reviewer-email" required> 
-            </div>
-            <div> 
-              <label for="book-title"><strong>Book Title</strong></label> 
-              <input type="text" name="book-title" placeholder="Book Title" id="book-title" required> 
-            </div>
-            <div> 
-              <label for="book-author"><strong>Author Name</strong></label> 
-              <input type="text" name="book-author" placeholder="Author Name" id="book-author" required> 
-            </div>
+  <article>
+    <h2>Submit a Review</h2>
+    <p>Our team is always looking to add thoughtful reviews of multigenerational novels and family sagas to our site. Have a book we should feature next? Submit your rating and review below!</p>
 
-            <div class="form-group">
-              <label><strong>Star Rating</strong> <span class="required">*</span></label>
-              <div class="star-input">
-                <input type="radio" id="star5" name="rating" value="5" required>
-                <label for="star5" class="fa fa-star" title="5 stars"></label>
+    <form id="review-form">
+      <div class="form-group">
+        <label for="reviewer-name"><strong>Your Name</strong></label>
+        <input type="text" name="name" placeholder="Your Name" id="reviewer-name">
+      </div>
 
-                <input type="radio" id="star4" name="rating" value="4">
-                <label for="star4" class="fa fa-star" title="4 stars"></label>
+      <div class="form-group">
+        <label for="reviewer-email"><strong>Your Email</strong></label>
+        <input type="email" name="email" placeholder="Your email" id="reviewer-email" required>
+      </div>
 
-                <input type="radio" id="star3" name="rating" value="3">
-                <label for="star3" class="fa fa-star" title="3 stars"></label>
+      <div class="form-group">
+        <label for="book-title"><strong>Book Title</strong></label>
+        <input type="text" name="book-title" placeholder="Book Title" id="book-title" required>
+      </div>
 
-                <input type="radio" id="star2" name="rating" value="2">
-                <label for="star2" class="fa fa-star" title="2 stars"></label>
+      <div class="form-group">
+        <label for="book-author"><strong>Author Name</strong></label>
+        <input type="text" name="book-author" placeholder="Author Name" id="book-author" required>
+      </div>
 
-                <input type="radio" id="star1" name="rating" value="1">
-                <label for="star1" class="fa fa-star" title="1 star"></label>
-              </div>
-            </div>
+      <div class="form-group">
+        <label><strong>Star Rating</strong> <span class="required">*</span></label>
+        <div class="star-input">
+          <input type="radio" id="star5" name="rating" value="5" required>
+          <label for="star5" class="fa fa-star" title="5 stars"></label>
 
-            <div>
-              <label for="user-review"><strong>Your Review</strong></label>
-              <textarea 
-                id="user-review" 
-                name="user-review" 
-                rows="5" 
-                placeholder="What made this family saga memorable? Share your thoughts without major spoilers..." required></textarea>
-            </div>
+          <input type="radio" id="star4" name="rating" value="4">
+          <label for="star4" class="fa fa-star" title="4 stars"></label>
 
-              <label class="group-label"><strong>Would you like your name included with your review if published?</strong></label>
-            <div class="radio-row">
-              <input type="radio" value="yes" name="include- name">
-              <label for="yes">Yes, include my name</label>
-            </div>
+          <input type="radio" id="star3" name="rating" value="3">
+          <label for="star3" class="fa fa-star" title="3 stars"></label>
 
-            <div class="radio-row">
-              <input type="radio" value="no" name="include-name">
-              <label for="no">No, post anonymously</label>
-            </div>
-            
-            <div> 
-              <input type="submit" value="Register" id="register"> 
-            </div> 
-          </form>
-          <div hidden id="confirmation-message">
-          </div>
-        </article>
-      </section>
+          <input type="radio" id="star2" name="rating" value="2">
+          <label for="star2" class="fa fa-star" title="2 stars"></label>
+
+          <input type="radio" id="star1" name="rating" value="1">
+          <label for="star1" class="fa fa-star" title="1 star"></label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="user-review"><strong>Your Review</strong></label>
+        <textarea id="user-review" name="user-review" rows="5" placeholder="What made this family saga memorable? Share your thoughts without major spoilers..." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="group-label"><strong>Would you like your name included with your review if published?</strong></label>
+        <div class="radio-row">
+          <input type="radio" id="yes" value="yes" name="include-name">
+          <label for="yes">Yes, include my name</label>
+        </div>
+
+        <div class="radio-row">
+          <input type="radio" id="no" value="no" name="include-name">
+          <label for="no">No, post anonymously</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <input type="submit" value="Submit Review" id="register">
+      </div>
+    </form>
+
+    <div hidden id="confirmation-message"></div>
+  </article>
+</section>
+</body>
   <footer>
     <p>©2026, The Inherited Story • All rights reserved</p>
   </footer>
