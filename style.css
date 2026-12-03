@@ -297,6 +297,7 @@ footer {
   flex-direction: column;
   gap: 24px;
   align-items: center;
+  background-color: #e9dccb;
 }
 
 .about-text,
