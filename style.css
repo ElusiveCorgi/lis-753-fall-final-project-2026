@@ -444,3 +444,16 @@ footer {
   background-color: #c5a78a;
   color: #43243a;
 }
+
+#confirmation-message {
+  border: 1px solid #c5a78a;
+  background-color: #43243a;
+  padding: 25px 40px;
+  font-weight: bold;
+  animation: fade-in 0.3s ease-out;
+  margin-top: 20px;
+}
+
+#confirmation-message[hidden] {
+  display: none;
+}
