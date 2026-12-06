@@ -1,8 +1,4 @@
-/* ========================================
-   THE INHERITED STORY - BOOKS PAGE
-   ======================================== */
-
-/* 1. GENERAL PAGE STYLING */
+/* Bools page: General Styling for all pages */
 
 * {
   box-sizing: border-box;
@@ -22,7 +18,6 @@ body {
   color: #43243a;
 }
 
-/* Keeps the page content from touching the edges */
 .books,
 .book-grid {
   width: 100%;
@@ -45,7 +40,7 @@ body {
   padding: 0 24px;
 }
 
-/* 2. HEADER */
+/* Header */
 
 .site-header {
   background-color: #e9dccb;
@@ -68,7 +63,6 @@ body {
   background: transparent;
 }
 
-/* Website title */
 .header h1 {
   margin: 0;
   font-size: clamp(1.25rem, 2.5vw, 2rem);
@@ -77,7 +71,7 @@ body {
 }
 
 
-/* 3. NAVIGATION AND SEARCH */
+/* Navigation and search bar */
 
 nav {
   display: flex;
@@ -122,7 +116,6 @@ nav ul li a:focus-visible {
   color: #fff8f0;
 }
 
-/* Search form */
 nav form {
   display: flex;
   flex-direction: row;
@@ -159,15 +152,13 @@ nav input[type="submit"]:focus-visible {
   color: #43243a;
 }
 
-/* Visible keyboard focus */
 a:focus-visible,
 input:focus-visible {
   outline: 3px solid #9b665b;
   outline-offset: 3px;
 }
 
-
-/* 4. BOOK PAGE INTRODUCTION */
+/* Intro */
 
 .books {
   margin-top: 24px;
@@ -188,7 +179,7 @@ input:focus-visible {
 }
 
 
-/* 5. BOOK GRID */
+/* Book Grid */
 
 .book-grid {
   display: grid;
@@ -260,8 +251,7 @@ input:focus-visible {
 }
 
 
-/* 6. RESPONSIVE LAYOUT */
-
+/* Responsive Layout */
 /* Tablet */
 @media screen and (max-width: 1100px) {
   .site-header,
@@ -309,7 +299,7 @@ footer {
   justify-content: center;
 }
 
-/* Smaller screens */
+/* Mobile */
 @media screen and (max-width: 650px) {
   .site-header {
     padding: 14px 12px;
@@ -387,8 +377,6 @@ footer {
     font-size: 1rem;
   }
 }
-
-/* Very narrow screens */
 @media screen and (max-width: 380px) {
   .header h1 {
     font-size: 1.1rem;
