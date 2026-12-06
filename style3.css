@@ -1,8 +1,4 @@
-/* ========================================
-   THE INHERITED STORY - AUTHORS PAGE
-   ======================================== */
-
-/* 1. GENERAL PAGE STYLING */
+/* Themes page: General styling */
 
 * {
   box-sizing: border-box;
@@ -34,7 +30,7 @@ body {
   padding: 0 24px;
 }
 
-/* 2. HEADER */
+/* Header */
 
 .site-header {
   background-color: #e9dccb;
@@ -57,7 +53,6 @@ body {
   background: transparent;
 }
 
-/* Website title */
 .header h1 {
   margin: 0;
   font-size: clamp(1.25rem, 2.5vw, 2rem);
@@ -66,7 +61,7 @@ body {
 }
 
 
-/* 3. NAVIGATION AND SEARCH */
+/* Navigation and search bar */
 
 nav {
   display: flex;
@@ -111,7 +106,6 @@ nav ul li a:focus-visible {
   color: #fff8f0;
 }
 
-/* Search form */
 nav form {
   display: flex;
   flex-direction: row;
@@ -148,7 +142,6 @@ nav input[type="submit"]:focus-visible {
   color: #43243a;
 }
 
-/* Visible keyboard focus */
 a:focus-visible,
 input:focus-visible {
   outline: 3px solid #9b665b;
@@ -156,8 +149,7 @@ input:focus-visible {
 }
 
 
-/* 6. RESPONSIVE LAYOUT */
-
+/* Responsive layout */
 /* Tablet */
 @media screen and (max-width: 1000px) {
   .site-header {
@@ -198,7 +190,6 @@ footer {
   justify-content: center;
 }
 
-/* Smaller screens */
 @media screen and (max-width: 650px) {
   .site-header {
     padding: 14px 12px;
@@ -312,8 +303,8 @@ body > p {
 
 .learn-more-button {
   display: inline-block;
-  align-self: flex-start; /* Prevents button from stretching full width */
-  margin-top: auto;       /* Pushes button to the bottom of the card */
+  align-self: flex-start;
+  margin-top: auto;
   padding: 10px 20px;
   background-color: #43243a;
   color: #fff8f0;
