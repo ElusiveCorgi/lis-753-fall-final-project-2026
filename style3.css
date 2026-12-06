@@ -1,8 +1,4 @@
-/* ========================================
-   THE INHERITED STORY - AUTHORS PAGE
-   ======================================== */
-
-/* 1. GENERAL PAGE STYLING */
+/* 1. Authors page */
 
 * {
   box-sizing: border-box;
@@ -34,7 +30,7 @@ body {
   padding: 0 24px;
 }
 
-/* 2. HEADER */
+/* Header */
 
 .site-header {
   background-color: #e9dccb;
@@ -57,7 +53,6 @@ body {
   background: transparent;
 }
 
-/* Website title */
 .header h1 {
   margin: 0;
   font-size: clamp(1.25rem, 2.5vw, 2rem);
@@ -66,7 +61,7 @@ body {
 }
 
 
-/* 3. NAVIGATION AND SEARCH */
+/* 3. Navigation and search bar */
 
 nav {
   display: flex;
@@ -111,7 +106,6 @@ nav ul li a:focus-visible {
   color: #fff8f0;
 }
 
-/* Search form */
 nav form {
   display: flex;
   flex-direction: row;
@@ -148,7 +142,6 @@ nav input[type="submit"]:focus-visible {
   color: #43243a;
 }
 
-/* Visible keyboard focus */
 a:focus-visible,
 input:focus-visible {
   outline: 3px solid #9b665b;
@@ -156,8 +149,7 @@ input:focus-visible {
 }
 
 
-/* 6. RESPONSIVE LAYOUT */
-
+/* Responsive Layout */
 /* Tablet */
 @media screen and (max-width: 1000px) {
   .site-header {
@@ -198,64 +190,69 @@ footer {
   justify-content: center;
 }
 
-/* Smaller screens */
 @media screen and (max-width: 650px) {
   .site-header {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding: 14px 12px;
   }
 
   .header {
-    gap: 8px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
   }
 
+  .header h1 {
+    font-size: 1.25rem;
+    text-align: center;
+    white-space: normal;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    overflow-x: visible;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+    gap: 6px;
+  }
+
+  nav ul li a {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  nav form {
+    width: 100%;
+    justify-content: center;
+  }
+
+  nav input[type="search"] {
+    flex: 1;
+    width: auto;
+    max-width: 240px;
+    padding: 7px 10px;
+    font-size: 0.85rem;
+  }
+
+  nav input[type="submit"] {
+    padding: 7px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+@media screen and (max-width: 380px) {
   .header h1 {
     font-size: 1.1rem;
   }
 
-  nav {
-    overflow-x: auto;
-    scrollbar-width: thin;
-  }
-
-  nav ul {
-    gap: 4px;
-  }
-
   nav ul li a {
-    padding: 5px 6px;
-    font-size: 0.7rem;
-  }
-
-  nav input[type="search"] {
-    width: 65px;
-    padding: 6px;
-    font-size: 0.7rem;
-  }
-
-  nav input[type="submit"] {
-    padding: 6px 8px;
-    font-size: 0.7rem;
-  }
-}
-
-/* Very narrow screens */
-@media screen and (max-width: 380px) {
-  .header h1 {
-    font-size: 0.95rem;
-  }
-
-  nav ul li a {
-    padding: 4px;
-    font-size: 0.65rem;
-  }
-
-  nav input[type="search"] {
-    width: 52px;
-  }
-
-  nav input[type="submit"] {
-    padding: 5px 6px;
+    padding: 5px 8px;
+    font-size: 0.75rem;
   }
 }
 
@@ -305,8 +302,8 @@ body > p {
 
 .learn-more-button {
   display: inline-block;
-  align-self: flex-start; /* Prevents button from stretching full width */
-  margin-top: auto;       /* Pushes button to the bottom of the card */
+  align-self: flex-start;
+  margin-top: auto;
   padding: 10px 20px;
   background-color: #43243a;
   color: #fff8f0;
