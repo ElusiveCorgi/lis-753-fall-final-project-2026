@@ -1,4 +1,4 @@
-/* 1. Home page: General Styling for all pages */
+/* Home page: General Styling for all pages */
 * {
   box-sizing: border-box;
 }
@@ -29,7 +29,6 @@ body {
   padding: 0 24px;
 }
 
-/* 2. HEADER */
 .site-header {
   background-color: #e9dccb;
   padding-top: 20px;
@@ -51,7 +50,6 @@ body {
   background: transparent;
 }
 
-/* Website title */
 .header h1 {
   margin: 0;
   font-size: clamp(1.25rem, 2.5vw, 2rem);
@@ -59,7 +57,7 @@ body {
   white-space: nowrap;
 }
 
-/* 3. NAVIGATION AND SEARCH */
+/* Navigation and search bar */
 nav {
   display: flex;
   flex-direction: row;
@@ -103,7 +101,6 @@ nav ul li a:focus-visible {
   color: #fff8f0;
 }
 
-/* Search form */
 nav form {
   display: flex;
   flex-direction: row;
@@ -140,7 +137,6 @@ nav input[type="submit"]:focus-visible {
   color: #43243a;
 }
 
-/* Visible keyboard focus */
 a:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
@@ -148,7 +144,7 @@ textarea:focus-visible {
   outline-offset: 3px;
 }
 
-/* 6. RESPONSIVE LAYOUT (HEADER & FOOTER) */
+/* Responsive layout for header and footer */
 /* Tablet */
 @media screen and (max-width: 1000px) {
   .site-header {
@@ -189,7 +185,7 @@ footer {
   justify-content: center;
 }
 
-/* Smaller screens */
+/* Mobile */
 @media screen and (max-width: 650px) {
   .site-header {
     padding: 14px 12px;
@@ -244,8 +240,6 @@ footer {
     font-size: 0.85rem;
   }
 }
-
-/* Very narrow screens */
 @media screen and (max-width: 380px) {
   .header h1 {
     font-size: 1.1rem;
@@ -257,7 +251,7 @@ footer {
   }
 }
 
-/* ======================================== 7. MAIN CONTENT & CARDS ======================================== */
+/* Main content for Home page */
 .page-container {
   max-width: 1400px;
   margin: 30px auto;
@@ -267,7 +261,7 @@ footer {
   gap: 28px;
 }
 
-/* Shared style for all three boxes */
+/* Shared box styling */
 .card-box {
   background-color: #fff8f0;
   border: 2px solid #c5a78a;
@@ -285,7 +279,7 @@ footer {
   line-height: 1.65;
 }
 
-/* TOP BOX: Stories We Carry (50% Text / 50% Image) */
+/* Top Box: Stories We Carry */
 .about {
   display: flex;
   flex-direction: column;
@@ -328,7 +322,7 @@ footer {
   border: 10px dotted #c5a78a;
 }
 
-/* BOTTOM ROW: Side-by-Side Boxes */
+/* Bottom Boxes */
 .two-column-row {
   display: flex;
   flex-direction: column;
@@ -340,7 +334,7 @@ footer {
   flex: 1;
 }
 
-/* Switch to side-by-side layouts on Tablet & Desktop */
+/* Tablet & Desktop */
 @media screen and (min-width: 850px) {
   .about {
     flex-direction: row;
@@ -352,7 +346,7 @@ footer {
   }
 }
 
-/* ======================================== 8. REVIEW FORM & STAR RATING ======================================== */
+/* Review submission form and star rating */
 #review-form {
   display: flex;
   flex-direction: column;
@@ -392,7 +386,7 @@ footer {
   color: #b03a2e;
 }
 
-/* Interactive 5-Star Rating */
+/* Star rating */
 .star-input {
   display: flex;
   flex-direction: row-reverse;
@@ -417,7 +411,6 @@ footer {
   color: #d49b35;
 }
 
-/* Radio Button Rows */
 .radio-row {
   display: flex;
   flex-direction: row;
@@ -432,7 +425,6 @@ footer {
   cursor: pointer;
 }
 
-/* Submit Button */
 #register {
   align-self: flex-start;
   padding: 12px 24px;
