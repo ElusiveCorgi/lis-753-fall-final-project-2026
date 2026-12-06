@@ -1,7 +1,4 @@
-   THE INHERITED STORY - AUTHORS PAGE
-   ======================================== */
-
-/* 1. GENERAL PAGE STYLING */
+/* 1. Themes page */
 
 * {
   box-sizing: border-box;
@@ -33,7 +30,7 @@ body {
   padding: 0 24px;
 }
 
-/* 2. HEADER */
+/* Header */
 
 .site-header {
   background-color: #e9dccb;
@@ -56,7 +53,6 @@ body {
   background: transparent;
 }
 
-/* Website title */
 .header h1 {
   margin: 0;
   font-size: clamp(1.25rem, 2.5vw, 2rem);
@@ -65,7 +61,7 @@ body {
 }
 
 
-/* 3. NAVIGATION AND SEARCH */
+/* 3. Navigation and search bar */
 
 nav {
   display: flex;
@@ -110,7 +106,6 @@ nav ul li a:focus-visible {
   color: #fff8f0;
 }
 
-/* Search form */
 nav form {
   display: flex;
   flex-direction: row;
@@ -147,7 +142,6 @@ nav input[type="submit"]:focus-visible {
   color: #43243a;
 }
 
-/* Visible keyboard focus */
 a:focus-visible,
 input:focus-visible {
   outline: 3px solid #9b665b;
@@ -155,8 +149,7 @@ input:focus-visible {
 }
 
 
-/* 6. RESPONSIVE LAYOUT */
-
+/* Responsive Layout */
 /* Tablet */
 @media screen and (max-width: 1000px) {
   .site-header {
@@ -197,133 +190,129 @@ footer {
   justify-content: center;
 }
 
-/* Smaller screens */
 @media screen and (max-width: 650px) {
   .site-header {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding: 14px 12px;
   }
 
   .header {
-    gap: 8px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
   }
 
+  .header h1 {
+    font-size: 1.25rem;
+    text-align: center;
+    white-space: normal;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    overflow-x: visible;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+    gap: 6px;
+  }
+
+  nav ul li a {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  nav form {
+    width: 100%;
+    justify-content: center;
+  }
+
+  nav input[type="search"] {
+    flex: 1;
+    width: auto;
+    max-width: 240px;
+    padding: 7px 10px;
+    font-size: 0.85rem;
+  }
+
+  nav input[type="submit"] {
+    padding: 7px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+@media screen and (max-width: 380px) {
   .header h1 {
     font-size: 1.1rem;
   }
 
-  nav {
-    overflow-x: auto;
-    scrollbar-width: thin;
-  }
-
-  nav ul {
-    gap: 4px;
-  }
-
   nav ul li a {
-    padding: 5px 6px;
-    font-size: 0.7rem;
-  }
-
-  nav input[type="search"] {
-    width: 65px;
-    padding: 6px;
-    font-size: 0.7rem;
-  }
-
-  nav input[type="submit"] {
-    padding: 6px 8px;
-    font-size: 0.7rem;
+    padding: 5px 8px;
+    font-size: 0.75rem;
   }
 }
 
-/* Very narrow screens */
-@media screen and (max-width: 380px) {
-  .header h1 {
-    font-size: 0.95rem;
-  }
-
-  nav ul li a {
-    padding: 4px;
-    font-size: 0.65rem;
-  }
-
-  nav input[type="search"] {
-    width: 52px;
-  }
-
-  nav input[type="submit"] {
-    padding: 5px 6px;
-  }
-}
-
-/* ========================================
-   THEMES PAGE
-   ======================================== */
-
-.themes-page {
+body > h1,
+body > p {
   max-width: 1400px;
-  margin: 0 auto;
-  padding: 24px 24px 48px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
 }
 
-.themes-page h1 {
-  margin-bottom: 12px;
+.author-profile {
+  display: flex;
+  border: 2px solid #9b665b;
+  overflow: hidden;
+  margin-bottom: 24px;
+  margin-left: 24px;
+  margin-right: 24px;
 }
 
-.themes-page .page-intro {
-  max-width: 750px;
-  margin-top: 0;
-  margin-bottom: 32px;
-  line-height: 1.6;
+.author-profile img {
+  flex: 0 0 25%;
+  width: 25%;
+  height: auto;
+  object-fit: cover;
 }
 
-/* 2 themes per row (2 rows total for 4 themes) */
-.themes-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+/* Stack vertically on small screens */
+@media (max-width: 600px) {
+  .author-profile {
+    flex-direction: column;
+  }
+
+  .author-profile img {
+    width: 100%;
+    flex: none;
+  }
 }
 
-/* Boxed card with everything centered */
-.theme-card {
+.author-content {
+  flex: 1;
+  padding: 20px;
   display: flex;
   flex-direction: column;
-  align-items: center;     /* Centers the tiny image horizontally */
-  text-align: center;      /* Centers the heading and paragraph text */
-  background-color: #E9DCCB;
-  border: 1px solid #c5a78b;
-  border-radius: 8px;
-  padding: 28px 24px;
-  gap: 12px;
 }
 
-/* Tiny theme icon */
-img {
-  width: 80px;
-  height: 80px;
-  max-width: 80px;
-  max-height: 80px;
-  object-fit: contain;
+.learn-more-button {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 10px 20px;
+  background-color: #43243a;
+  color: #fff8f0;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
 }
 
-.theme-name {
-  margin: 4px 0 0;
-  font-size: 1.3rem;
-  color: #43243a;
-}
-
-.theme-description {
-  margin: 0;
-  line-height: 1.6;
-  max-width: 55ch;
-  color: #43243a       /* Keeps centered text easy to read */
-}
-
-/* Stack into 1 column on mobile screens */
-@media screen and (max-width: 750px) {
-  .themes-grid {
-    grid-template-columns: 1fr;
-  }
+.learn-more-button:hover {
+  background-color: #c5a78b;
 }
