@@ -1,8 +1,4 @@
-/* ========================================
-   THE INHERITED STORY - REVIEWS PAGE
-   ======================================== */
-
-/* 1. GENERAL PAGE STYLING */
+/* 1. Review page */
 
 * {
   box-sizing: border-box;
@@ -22,7 +18,7 @@ body {
   color: #43243a;
 }
 
-/* 2. HEADER */
+/* Header */
 
 .site-header {
   width: 100%;
@@ -49,7 +45,6 @@ body {
   background: transparent;
 }
 
-/* Website title */
 .header h1 {
   margin: 0;
   font-size: clamp(1.25rem, 2.5vw, 2rem);
@@ -57,7 +52,7 @@ body {
   white-space: nowrap;
 }
 
-/* 3. NAVIGATION AND SEARCH */
+/* Navigation and search bar */
 
 nav {
   display: flex;
@@ -102,7 +97,6 @@ nav ul li a:focus-visible {
   color: #fff8f0;
 }
 
-/* Search form */
 nav form {
   display: flex;
   flex-direction: row;
@@ -139,14 +133,13 @@ nav input[type="submit"]:focus-visible {
   color: #43243a;
 }
 
-/* Visible keyboard focus */
 a:focus-visible,
 input:focus-visible {
   outline: 3px solid #9b665b;
   outline-offset: 3px;
 }
 
-/* 4. REVIEWS CONTENT */
+/* Reviews main content */
 
 body > h1,
 body > p {
@@ -160,9 +153,8 @@ body > p {
 .book-review {
   display: flex;
   max-width: 1352px;
-  margin-left: 24px;
-  margin-right: 24px;
-  margin-bottom: 24px;
+  width: calc(100% - 48px);
+  margin: 0 auto 24px auto;
   border: 2px solid #9b665b;
   background-color: #fff8f0;
   overflow: hidden;
@@ -230,7 +222,7 @@ body > p {
   color: #43243a;
 }
 
-/* 5. FOOTER */
+/* Footer */
 
 footer {
   background-color: #e9dccb;
@@ -243,10 +235,9 @@ footer {
   justify-content: center;
 }
 
-/* 6. RESPONSIVE LAYOUT */
-
+/* Responsive layout */
 /* Tablet */
-@media screen and (max-width: 1000px) {
+@media screen and (max-width: 1100px) {
   .site-header {
     padding-left: 16px;
     padding-right: 16px;
@@ -254,6 +245,8 @@ footer {
 
   .header {
     gap: 10px;
+    padding-left: 8px;
+    padding-right: 8px;
   }
 
   nav {
@@ -270,57 +263,71 @@ footer {
   }
 
   nav input[type="search"] {
-    width: 90px;
+    width: 85px;
   }
 }
 
-/* Smaller screens */
-@media screen and (max-width: 650px) {
+@media screen and (max-width: 750px) {
   .site-header {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding: 14px 12px;
   }
 
   .header {
-    gap: 8px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 0;
   }
 
   .header h1 {
-    font-size: 1.1rem;
+    font-size: 1.25rem;
+    text-align: center;
+    white-space: normal;
   }
 
   nav {
-    overflow-x: auto;
-    scrollbar-width: thin;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    overflow-x: visible;
   }
 
   nav ul {
-    gap: 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+    gap: 6px;
   }
 
   nav ul li a {
-    padding: 5px 6px;
-    font-size: 0.7rem;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  nav form {
+    width: 100%;
+    justify-content: center;
   }
 
   nav input[type="search"] {
-    width: 65px;
-    padding: 6px;
-    font-size: 0.7rem;
+    flex: 1;
+    width: auto;
+    max-width: 240px;
+    padding: 7px 10px;
+    font-size: 0.85rem;
   }
 
   nav input[type="submit"] {
-    padding: 6px 8px;
-    font-size: 0.7rem;
+    padding: 7px 12px;
+    font-size: 0.85rem;
   }
 }
 
-/* Stack review cards vertically on small screens */
 @media screen and (max-width: 600px) {
   .book-review {
     flex-direction: column;
-    margin-left: 24px;
-    margin-right: 24px;
+    width: calc(100% - 24px);
+    margin: 0 auto 24px auto;
   }
 
   .book-review img {
@@ -330,22 +337,13 @@ footer {
   }
 }
 
-/* Very narrow screens */
 @media screen and (max-width: 380px) {
   .header h1 {
-    font-size: 0.95rem;
+    font-size: 1.1rem;
   }
 
   nav ul li a {
-    padding: 4px;
-    font-size: 0.65rem;
-  }
-
-  nav input[type="search"] {
-    width: 52px;
-  }
-
-  nav input[type="submit"] {
-    padding: 5px 6px;
+    padding: 5px 8px;
+    font-size: 0.75rem;
   }
 }
